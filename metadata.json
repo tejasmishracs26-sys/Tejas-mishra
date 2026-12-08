@@ -1,0 +1,6 @@
+{
+  "name": "SciCalc Studio",
+  "description": "Full-stack precision scientific calculator with safe expression parsing, angle modes, memory registers, and persistent calculation history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
